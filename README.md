@@ -4,51 +4,117 @@
   <img src="./assets/hero-banner.webp" alt="Sicky Kumar — Full-Stack & AI Developer" width="100%" />
 </a>
 
-# Hi, I'm Sicky Kumar
+<br/><br/>
 
-**Full-Stack MERN & AI Developer · Building Scalable Web, Desktop & AI Products**
+<h1>Hi, I'm <a href="https://www.sickykumar.in">Sicky Kumar</a></h1>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sickykumar.in-7C3AED?style=flat-square)](https://www.sickykumar.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sickykumar/)
-[![Repositories](https://img.shields.io/badge/GitHub-All_Projects-181717?style=flat-square&logo=github)](https://github.com/sickykumar?tab=repositories)
-[![Telegram](https://img.shields.io/badge/Telegram-Message-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/sicky9304s)
+<a href="https://www.sickykumar.in">
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=520&height=42&lines=AI-POWERED+FULL-STACK+DEVELOPER;Building+SaaS+%C2%B7+Desktop+%C2%B7+AI+Products;MERN+Stack+%C2%B7+Electron+%C2%B7+LLM+Systems" alt="Typing Subtitle" />
+</a>
+
+<p>
+  <b>Building scalable web platforms, Windows desktop apps, and AI-driven products.</b>
+</p>
+
+<p>
+  <a href="https://www.sickykumar.in"><img src="https://img.shields.io/badge/Portfolio-sickykumar.in-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sickykumar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/sickykumar?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_Repos-00F5FF?style=for-the-badge&logo=github&logoColor=black" alt="Projects" /></a>
+  <a href="https://t.me/sicky9304s"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
 
 </div>
 
 ---
 
-### About Me
-
-- Building production-grade **full-stack web apps**, **Windows desktop apps (Electron)**, and **AI-powered tools** (Google Gemini & Groq).
-- Focused on clean architecture, fast UI/UX, secure APIs, and end-to-end deployment (**Vercel · Render · MongoDB Atlas · GitHub Actions**).
-- Currently maintaining **[Music Hub Studio](https://github.com/sickykumar/music-hub-studio)** and **[PathKhojo AI Job Portal](https://github.com/sickykumar/job_portal_new)**.
-
----
-
-### Tech Stack
-
-| Area | Technologies |
-| --- | --- |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS, Framer Motion, Redux Toolkit, TanStack Query |
-| **Backend & DB** | Node.js, Express, Python, MongoDB, Mongoose, MySQL, Prisma, JWT, Zod |
-| **Desktop & Mobile** | Electron, React Native, Expo |
-| **AI & Cloud** | Google Gemini, Groq, OpenAI, Cloudinary, Stripe, Razorpay, GitHub Actions, Vercel |
-
----
-
-### Featured Projects
-
-| Project | What It Does | Stack | Links |
-| --- | --- | --- | --- |
-| **[Music Hub Studio](https://github.com/sickykumar/music-hub-studio)** | Offline-first Windows music & video player with 3D Theme Studio, `yt-dlp` engine & auto-updates | `Electron` `React` `Express` | [Releases](https://github.com/sickykumar/music-hub-studio/releases/latest) |
-| **[PathKhojo (Job Portal)](https://github.com/sickykumar/job_portal_new)** | Role-isolated hiring platform with ATS Resume Checker & Gemini AI Career Coach | `React 19` `Express 5` `MongoDB` | [Live](https://pathkhojo.sickykumar.in) |
-| **[AI E-Learning Platform](https://github.com/sickykumar/e-learning-platform)** | MERN LMS with Razorpay checkout, progress tracking & Groq AI Academy Advisor | `MERN` `Groq AI` `Razorpay` | [Live](https://e-learning-platform-delta-nine.vercel.app/) |
-| **[AgriConnect](https://github.com/sickykumar/agriconnect)** | Direct farmer-to-customer marketplace with Recharts analytics & KYC verification | `MERN` `Recharts` `Stripe` | [Live](https://agriconnect-seven-sigma.vercel.app/) |
-| **[AI Food Ordering App](https://github.com/sickykumar/ai-powered-food-app)** | Full-stack food delivery app with Stripe checkout & Groq AI review/menu intelligence | `React` `Redux` `Groq AI` | [Live](https://ai-powered-food-24e5s3p9y-sicky-kumars-projects.vercel.app/) |
-| **[3D Developer Portfolio](https://github.com/sickykumar/main-portfolio)** | Interactive 3D spring-tilt portfolio with vector transcripts & Admin CRUD portal | `MERN` `Gemini` `Cloudinary` | [Live](https://main-portfolio-sand-iota.vercel.app/) |
-
----
+## Tech Stack
 
 <div align="center">
-  <sub>Daily activity tracked in <a href="./DAILY_LOG.md">DAILY_LOG.md</a> · Open to Full-Stack & AI Engineering opportunities.</sub>
+
+**Frontend:**
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+**Backend & Databases:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Desktop, AI & Cloud:**
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+</div>
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/sickykumar/music-hub-studio">Music Hub Studio</a></h3>
+      <p>Offline-first Windows desktop music &amp; video player with 3D Theme Studio, <code>yt-dlp</code> streaming engine, category downloads, and GitHub auto-updates.</p>
+      <p><code>Electron</code> · <code>React</code> · <code>Express</code> · <code>yt-dlp</code></p>
+      <a href="https://github.com/sickykumar/music-hub-studio/releases/latest"><img src="https://img.shields.io/badge/Download_v3.0.1-10B981?style=flat-square&logo=windows&logoColor=white" alt="Download" /></a>
+      <a href="https://github.com/sickykumar/music-hub-studio"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/sickykumar/job_portal_new">PathKhojo (AI Job Portal)</a></h3>
+      <p>Role-isolated hiring platform for Candidates, Recruiters &amp; Admins with ATS Resume Checker, AI Career Coach, and automated ICS interview invites.</p>
+      <p><code>React 19</code> · <code>Express 5</code> · <code>MongoDB</code> · <code>Gemini AI</code></p>
+      <a href="https://pathkhojo.sickykumar.in"><img src="https://img.shields.io/badge/Live_App-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+      <a href="https://github.com/sickykumar/job_portal_new"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/sickykumar/e-learning-platform">AI E-Learning Platform</a></h3>
+      <p>Full-stack MERN LMS featuring Razorpay checkout, lesson progress tracking, Admin dashboard, and a context-aware Groq AI Academy Advisor.</p>
+      <p><code>React 19</code> · <code>Express 5</code> · <code>MongoDB</code> · <code>Groq AI</code></p>
+      <a href="https://e-learning-platform-delta-nine.vercel.app/"><img src="https://img.shields.io/badge/Live_App-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+      <a href="https://github.com/sickykumar/e-learning-platform"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌾 <a href="https://github.com/sickykumar/agriconnect">AgriConnect Marketplace</a></h3>
+      <p>Direct farmer-to-customer marketplace with role-based portals, Recharts earnings analytics, KYC verification queue, and AgriBot assistant.</p>
+      <p><code>React 19</code> · <code>Express</code> · <code>MongoDB</code> · <code>Recharts</code></p>
+      <a href="https://agriconnect-seven-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live_App-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+      <a href="https://github.com/sickykumar/agriconnect"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 <a href="https://github.com/sickykumar/ai-powered-food-app">AI Food Ordering App</a></h3>
+      <p>Full-stack food delivery platform with Stripe checkout, Admin order management, and Groq AI dish metadata &amp; review sentiment analysis.</p>
+      <p><code>React</code> · <code>Redux Toolkit</code> · <code>Stripe</code> · <code>Groq AI</code></p>
+      <a href="https://ai-powered-food-24e5s3p9y-sicky-kumars-projects.vercel.app/"><img src="https://img.shields.io/badge/Live_App-F97316?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+      <a href="https://github.com/sickykumar/ai-powered-food-app"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔮 <a href="https://github.com/sickykumar/main-portfolio">3D Developer Portfolio</a></h3>
+      <p>Interactive 3D spring-tilt portfolio featuring holographic video backdrops, vector academic transcripts, Gemini project search &amp; Admin CRUD.</p>
+      <p><code>React 19</code> · <code>Framer Motion</code> · <code>Cloudinary</code> · <code>Gemini</code></p>
+      <a href="https://main-portfolio-sand-iota.vercel.app/"><img src="https://img.shields.io/badge/Live_App-EC4899?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+      <a href="https://github.com/sickykumar/main-portfolio"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" alt="Repo" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Architecture & Activity
+
+<div align="center">
+  <img src="./assets/architecture.webp" alt="Full-Stack Architecture" width="100%" />
+  <br/><br/>
+  <sub>Daily engineering log: <a href="./DAILY_LOG.md">DAILY_LOG.md</a> · Open to Full-Stack &amp; AI Engineering roles and collaborations.</sub>
 </div>
