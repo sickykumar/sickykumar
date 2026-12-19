@@ -27,9 +27,19 @@
 
 ---
 
-## Tech Stack
+## 🌌 3D Tech Ecosystem & Stack
 
 <div align="center">
+
+<img src="./assets/tech-ecosystem.webp" alt="Sicky Kumar 3D Tech Ecosystem" width="100%" />
+
+<br/><br/>
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,python,mongodb,mysql,electron,vercel,githubactions" alt="Tech Stack Icons" />
+</a>
+
+<br/><br/>
 
 **Frontend:**
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -117,4 +127,6 @@
   <img src="./assets/architecture.webp" alt="Full-Stack Architecture" width="100%" />
   <br/><br/>
   <sub>Daily engineering log: <a href="./DAILY_LOG.md">DAILY_LOG.md</a> · Open to Full-Stack &amp; AI Engineering roles and collaborations.</sub>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00F5FF,100:10B981&height=90&section=footer" width="100%" alt="Animated Wave Footer" />
 </div>
