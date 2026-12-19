@@ -1,0 +1,49 @@
+name: Daily Dev Log Update
+
+on:
+  schedule:
+    - cron: '30 3 * * *' # Runs daily at 09:00 AM IST (03:30 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update Daily Dev Log
+        run: |
+          python3 - <<'EOF'
+          from datetime import datetime, timezone, timedelta
+          ist = timezone(timedelta(hours=5, minutes=30))
+          today = datetime.now(ist).strftime('%Y-%m-%d')
+          tips = [
+            "Write less code that does more.",
+            "Measure before optimizing; profile before guessing.",
+            "Small, focused commits keep history easy to debug.",
+            "Validate all external inputs at the boundary.",
+            "Automate repetitive checks so you can ship faster.",
+            "Keep UI states complete: loading, empty, error, and success.",
+            "Simple architecture scales better than premature abstraction.",
+          ]
+          idx = datetime.now(ist).toordinal() % len(tips)
+          content = f"# Daily Dev Log\n\n- **Last Active:** {today} (IST)\n- **Engineering Note:** {tips[idx]}\n"
+          with open('DAILY_LOG.md', 'w', encoding='utf-8') as f:
+            f.write(content)
+          EOF
+
+      - name: Commit and Push
+        run: |
+          git config user.name "sickykumar"
+          git config user.email "sickykumar60660@gmail.com"
+          git add DAILY_LOG.md
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: daily dev log update ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
