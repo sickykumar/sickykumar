@@ -9,7 +9,9 @@
 <p>
   <a href="https://www.sickykumar.in"><img src="https://img.shields.io/badge/Portfolio-sickykumar.in-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sickykumar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/sickykumar?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_Repos-00F5FF?style=for-the-badge&logo=github&logoColor=black" alt="Projects" /></a>
+  <a href="https://github.com/sickykumar?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsickykumar&query=%24.public_repos&label=PUBLIC_REPOS&color=00F5FF&style=for-the-badge&logo=github&logoColor=black" alt="Public Repos" /></a>
+  <a href="https://github.com/sickykumar?tab=followers"><img src="https://img.shields.io/github/followers/sickykumar?label=FOLLOWERS&style=for-the-badge&logo=github&color=6366F1" alt="Followers" /></a>
+  <a href="https://github.com/sickykumar?tab=stars"><img src="https://img.shields.io/github/stars/sickykumar?affiliations=OWNER&label=STARS&style=for-the-badge&logo=github&color=F59E0B" alt="Total Stars" /></a>
   <a href="https://t.me/sicky9304s"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <img src="https://komarev.com/ghpvc/?username=sickykumar&label=PROFILE_VIEWS&color=10B981&style=for-the-badge" alt="Profile Views" />
 </p>
