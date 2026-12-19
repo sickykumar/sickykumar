@@ -1,27 +1,24 @@
 <div align="center">
 
-<a href="https://www.sickykumar.in">
-  <img src="./assets/hero-banner.webp" alt="Sicky Kumar — Full-Stack & AI Developer" width="100%" />
-</a>
-
-<br/><br/>
-
-<h1>Hi, I'm <a href="https://www.sickykumar.in">Sicky Kumar</a></h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00F5FF,100:10B981&height=135&section=header&text=Sicky%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Powered%20Full-Stack%20Developer&descAlignY=62&descSize=16" width="100%" alt="Sicky Kumar Header" />
 
 <a href="https://www.sickykumar.in">
   <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=520&height=42&lines=AI-POWERED+FULL-STACK+DEVELOPER;Building+SaaS+%C2%B7+Desktop+%C2%B7+AI+Products;MERN+Stack+%C2%B7+Electron+%C2%B7+LLM+Systems" alt="Typing Subtitle" />
 </a>
 
 <p>
-  <b>Building scalable web platforms, Windows desktop apps, and AI-driven products.</b>
-</p>
-
-<p>
   <a href="https://www.sickykumar.in"><img src="https://img.shields.io/badge/Portfolio-sickykumar.in-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sickykumar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/sickykumar?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_Repos-00F5FF?style=for-the-badge&logo=github&logoColor=black" alt="Projects" /></a>
   <a href="https://t.me/sicky9304s"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sickykumar&label=PROFILE_VIEWS&color=10B981&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=sickykumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7C3AED&text_color=E2E8F0" height="165" alt="Sicky Kumar GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sickykumar&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=7C3AED&currStreakLabel=00F5FF" height="165" alt="Sicky Kumar GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sickykumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=E2E8F0" height="165" alt="Sicky Kumar Top Languages" />
 
 </div>
 
@@ -118,16 +115,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 📊 GitHub Analytics & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sickykumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7C3AED&text_color=E2E8F0" height="165" alt="Sicky Kumar GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sickykumar&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=7C3AED&currStreakLabel=00F5FF" height="165" alt="Sicky Kumar GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sickykumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=E2E8F0" height="165" alt="Sicky Kumar Top Languages" />
-</div>
 
 ---
 
