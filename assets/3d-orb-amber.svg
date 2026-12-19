@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="160" height="160">
+  <defs>
+    <radialGradient id="coreGradA" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#FBBF24" />
+      <stop offset="68%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#1E0712" />
+    </radialGradient>
+    <linearGradient id="ringGradA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <filter id="glowA" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .floatA { animation: floatYA 4s ease-in-out 1.2s infinite; transform-origin: 110px 110px; }
+      .spin1A { animation: spinAA 9s linear infinite; transform-origin: 110px 110px; }
+      .spin2A { animation: spinBA 12s linear infinite; transform-origin: 110px 110px; }
+      .pulseA { animation: pulseHaloA 3.2s ease-in-out 1s infinite; transform-origin: 110px 110px; }
+      @keyframes floatYA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes spinAA {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinBA {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseHaloA {
+        0%, 100% { opacity: 0.45; transform: scale(0.95); }
+        50% { opacity: 0.85; transform: scale(1.06); }
+      }
+    </style>
+  </defs>
+
+  <circle cx="110" cy="110" r="82" fill="#F43F5E" opacity="0.16" class="pulseA" filter="url(#glowA)" />
+
+  <g class="floatA">
+    <g class="spin1A">
+      <ellipse cx="110" cy="110" rx="88" ry="30" transform="rotate(-22 110 110)" fill="none" stroke="url(#ringGradA)" stroke-width="2.6" stroke-dasharray="14 8" />
+      <circle cx="192" cy="77" r="4.5" fill="#FBBF24" filter="url(#glowA)" />
+    </g>
+
+    <g class="spin2A">
+      <ellipse cx="110" cy="110" rx="84" ry="28" transform="rotate(28 110 110)" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.85" />
+      <circle cx="36" cy="150" r="4" fill="#F43F5E" filter="url(#glowA)" />
+    </g>
+
+    <circle cx="110" cy="110" r="48" fill="url(#coreGradA)" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" filter="url(#glowA)" />
+    <ellipse cx="92" cy="88" rx="15" ry="7" transform="rotate(-28 92 88)" fill="rgba(255,255,255,0.65)" />
+  </g>
+</svg>

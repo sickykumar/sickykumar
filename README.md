@@ -7,9 +7,11 @@
 </a>
 
 <p>
-  <img src="./assets/3d-orb.svg" width="110" height="110" alt="3D Animated Orb" />
+  <img src="./assets/3d-orb.svg" width="105" height="105" alt="3D Cyan-Violet Orb" />
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/3d-cube.svg" width="110" height="110" alt="3D Animated Cube" />
+  <img src="./assets/3d-orb-emerald.svg" width="105" height="105" alt="3D Emerald Orb" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/3d-orb-amber.svg" width="105" height="105" alt="3D Rose-Amber Orb" />
 </p>
 
 <p>
