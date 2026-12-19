@@ -121,7 +121,18 @@
 
 ---
 
-## Architecture & Activity
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sickykumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7C3AED&text_color=E2E8F0" height="165" alt="Sicky Kumar GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sickykumar&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=7C3AED&currStreakLabel=00F5FF" height="165" alt="Sicky Kumar GitHub Streak" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sickykumar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F5FF&line=7C3AED&point=10B981&area=true" width="100%" alt="GitHub Activity Graph" />
+</div>
+
+---
+
+## Architecture & Daily Log
 
 <div align="center">
   <img src="./assets/architecture.webp" alt="Full-Stack Architecture" width="100%" />
