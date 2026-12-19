@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="160" height="160">
+  <defs>
+    <linearGradient id="topFace" x1="40" y1="28" x2="180" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="40%" stop-color="#00F5FF" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="leftFace" x1="40" y1="70" x2="110" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#090D1F" />
+    </linearGradient>
+    <linearGradient id="rightFace" x1="180" y1="70" x2="110" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#070A18" />
+    </linearGradient>
+    <filter id="cubeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .floatCube { animation: floatC 4.2s ease-in-out infinite; transform-origin: 110px 110px; }
+      .pulseCore { animation: pulseC 2.8s ease-in-out infinite; transform-origin: 110px 110px; }
+      @keyframes floatC {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-7px) rotate(3deg); }
+      }
+      @keyframes pulseC {
+        0%, 100% { opacity: 0.45; transform: scale(0.94); }
+        50% { opacity: 0.9; transform: scale(1.07); }
+      }
+    </style>
+  </defs>
+
+  <circle cx="110" cy="112" r="78" fill="#7C3AED" opacity="0.16" class="pulseCore" filter="url(#cubeGlow)" />
+
+  <g class="floatCube">
+    <path d="M110 34L176 72V148L110 186L44 148V72L110 34Z" fill="url(#rightFace)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" filter="url(#cubeGlow)" />
+    <path d="M110 34L176 72L110 110L44 72L110 34Z" fill="url(#topFace)" />
+    <path d="M44 72L110 110V186L44 148V72Z" fill="url(#leftFace)" />
+    <path d="M110 78L138 94V126L110 142L82 126V94L110 78Z" fill="rgba(7,11,24,0.72)" stroke="#00F5FF" stroke-width="2" />
+    <circle cx="110" cy="110" r="8" fill="#ffffff" filter="url(#cubeGlow)" />
+  </g>
+</svg>
