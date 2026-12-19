@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00F5FF,100:10B981&height=135&section=header&text=Sicky%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Powered%20Full-Stack%20Developer&descAlignY=62&descSize=16" width="100%" alt="Sicky Kumar Header" />
-
 <a href="https://www.sickykumar.in">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=520&height=42&lines=AI-POWERED+FULL-STACK+DEVELOPER;Building+SaaS+%C2%B7+Desktop+%C2%B7+AI+Products;MERN+Stack+%C2%B7+Electron+%C2%B7+LLM+Systems" alt="Typing Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=24&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=580&height=48&lines=AI-POWERED+FULL-STACK+DEVELOPER;Building+SaaS+%C2%B7+Desktop+%C2%B7+AI+Products;MERN+Stack+%C2%B7+Electron+%C2%B7+LLM+Systems" alt="Typing Subtitle" />
 </a>
 
 <p>
-  <img src="./assets/3d-orb.svg" width="105" height="105" alt="3D Cyan-Violet Orb" />
+  <img src="./assets/3d-orb.svg" width="100" height="100" alt="3D Cyan-Violet Orb" />
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/3d-orb-emerald.svg" width="105" height="105" alt="3D Emerald Orb" />
+  <img src="./assets/3d-orb-emerald.svg" width="100" height="100" alt="3D Emerald Orb" />
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/3d-orb-amber.svg" width="105" height="105" alt="3D Rose-Amber Orb" />
+  <img src="./assets/3d-orb-amber.svg" width="100" height="100" alt="3D Rose-Amber Orb" />
 </p>
 
 <p>
